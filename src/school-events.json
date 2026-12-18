@@ -1,16 +1,6 @@
 [
   {
-    "uid": "6b23c71839a9c",
-    "title": "FabLab Demo",
-    "date": "2026-09-29",
-    "time": "12:00PM - 1:00PM",
-    "when": "Tuesday Sep 29, 2026\n12:00PM - 1:00PM",
-    "where": "Media Services",
-    "blurb": "Media Services will be hosting a demo of the Cricut, Embroidery Machine, 3D Printer, and Laser Cutter, for students to learn more about how they can incorporate these tools into a wide range of projects.",
-    "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/events/fablab-demo"
-  },
-  {
-    "uid": "6b23c71838b13",
+    "uid": "6b2518d65b2bf",
     "title": "WUSA Satellite Campus Lunch",
     "date": "2026-10-01",
     "time": "12:00PM - 1:30PM",
@@ -20,27 +10,7 @@
     "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/events/wusa-satellite-campus-lunch"
   },
   {
-    "uid": "6b23c7183a95e",
-    "title": "FabLab Demo",
-    "date": "2026-10-02",
-    "time": "12:00PM - 1:00PM",
-    "when": "Friday Oct 2, 2026\n12:00PM - 1:00PM",
-    "where": "Media Services",
-    "blurb": "Media Services will be hosting a demo of the Cricut, Embroidery Machine, 3D Printer, and Laser Cutter, for students to learn more about how they can incorporate these tools into a wide range of projects.",
-    "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/events/fablab-demo"
-  },
-  {
-    "uid": "6b23c7183c55e",
-    "title": "The Hobbit at the Stratford Festival",
-    "date": "2026-10-08",
-    "time": "12:00PM - 4:00PM",
-    "when": "Thursday Oct 8, 2026\n12:00PM - 4:00PM",
-    "where": "Avon Theatre",
-    "blurb": "Join the Stratford School for a trip to the Stratford Festival to see The Hobbit [https://www.stratfordfestival.ca/WhatsOn/PlaysAndEvents/Production/The-Hobbit] on Thursday, Oct. 8th. This event is open to current…",
-    "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/events/hobbit-stratford-festival-0"
-  },
-  {
-    "uid": "6b23c71836338",
+    "uid": "6b2518d657b9c",
     "title": "Board Game Café",
     "date": "2026-10-09",
     "time": "12:00PM - 1:30PM",
@@ -50,7 +20,7 @@
     "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/events/board-game-cafe"
   },
   {
-    "uid": "6b23c71837cf3",
+    "uid": "6b2518d659cf3",
     "title": "uXperience Design Jam - Sponsored by Sunlife",
     "date": "2026-10-19",
     "time": "All day",
@@ -60,17 +30,7 @@
     "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/events/uxperience-design-jam-sponsored-sun-life"
   },
   {
-    "uid": "6b23c7183b547",
-    "title": "The Hobbit at the Stratford Festival (ASL Interpreted)",
-    "date": "2026-10-21",
-    "time": "12:00PM - 4:00PM",
-    "when": "Wednesday Oct 21, 2026\n12:00PM - 4:00PM",
-    "where": "Avon Theatre",
-    "blurb": "Join the Stratford School for a trip to the Stratford Festival to see The Hobbit [https://www.stratfordfestival.ca/WhatsOn/PlaysAndEvents/Production/The-Hobbit] on Wednesday, Oct. 21st (ASL Interpreted performance).…",
-    "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/events/hobbit-stratford-festival-asl-interpreted"
-  },
-  {
-    "uid": "6b23c71837127",
+    "uid": "6b2518d658c24",
     "title": "Paws & Unwind",
     "date": "2026-11-11",
     "time": "12:00PM - 1:30PM",
@@ -80,7 +40,7 @@
     "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/events/paws-unwind"
   },
   {
-    "uid": "6b23c7183364d",
+    "uid": "6b2518d6555d4",
     "title": "Holiday Social - Home Alone",
     "date": "2026-11-27",
     "time": "12:00PM - 1:30PM",
@@ -90,7 +50,7 @@
     "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/events/holiday-social-home-alone"
   },
   {
-    "uid": "6b23c7182f7f9",
+    "uid": "6b2518d654472",
     "title": "Holiday Social - The Grinch",
     "date": "2026-12-01",
     "time": "12:00PM - 1:30PM",
@@ -100,7 +60,7 @@
     "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/events/holiday-social-grinch"
   },
   {
-    "uid": "6b23c718344fe",
+    "uid": "6b2518d656694",
     "title": "Capstone Symposium",
     "date": "2026-12-04",
     "time": "11:00AM - 3:00PM",
@@ -108,5 +68,35 @@
     "where": "Stratford School",
     "blurb": "Meet graduating GBDA students, explore their Capstone projects and see how research, design and business come together in their work. This year’s Capstone focuses on Designing for Health, with 35 student projects…",
     "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/events/capstone-symposium-f26"
+  },
+  {
+    "uid": "6b2518d652dca",
+    "title": "Create Your Own Vision Board: Thursday",
+    "date": "2027-01-14",
+    "time": "11:30AM - 1:30PM",
+    "when": "Thursday Jan 14, 2027\n11:30AM - 1:30PM",
+    "where": "Stratford School",
+    "blurb": "Join us in DMS 1004 on January 14th or 15th to create your very own 2027 vision board!",
+    "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/events/create-your-own-vision-board-thursday"
+  },
+  {
+    "uid": "6b2518d651ad1",
+    "title": "Create Your Own Vision Board: Friday",
+    "date": "2027-01-15",
+    "time": "11:30AM - 1:30PM",
+    "when": "Friday Jan 15, 2027\n11:30AM - 1:30PM",
+    "where": "DMS 1004",
+    "blurb": "Join us in DMS 1004 on January 14th or 15th to create your very own 2027 vision board!",
+    "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/events/create-your-own-vision-board-friday"
+  },
+  {
+    "uid": "6b2518d64d0b7",
+    "title": "WUSA Satellite Campus Lunch",
+    "date": "2027-01-28",
+    "time": "11:30AM - 1:30PM",
+    "when": "Thursday Jan 28, 2027\n11:30AM - 1:30PM",
+    "where": "Stratford School",
+    "blurb": "Join us for a FREE midday event where you can enjoy great food, get crafty and reconnect with friends.",
+    "url": "https://uwaterloo.ca/stratford-school-of-interaction-design-and-business/events/wusa-satellite-campus-lunch-0"
   }
 ]
