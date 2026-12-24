@@ -398,5 +398,13 @@
     "kind": "exam",
     "term": "Fall 2027",
     "url": "https://uwaterloo.ca/important-dates/undergraduate/2027-2028/final-examination-period"
+  },
+  {
+    "date": "2027-12-24",
+    "end": "2027-12-31",
+    "title": "University closed for the holidays",
+    "kind": "holiday",
+    "term": "Fall 2027",
+    "url": "https://uwaterloo.ca/important-dates/undergraduate/2027-2028/university-holiday-closure"
   }
 ]
